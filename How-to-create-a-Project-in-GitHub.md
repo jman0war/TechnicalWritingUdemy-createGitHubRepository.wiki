@@ -1,4 +1,4 @@
-**# Summary**
+# **Summary**
 Instructions for starting a project in GitHub.
 
 # **Prerequisites**
